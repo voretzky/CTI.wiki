@@ -1,4 +1,4 @@
 # Introduction
 
-This library contains links to open source publications relating to cyber threats and intelligence.
+This library contains useful resources and links to publications relating to cyber threats and intelligence.
 ***
