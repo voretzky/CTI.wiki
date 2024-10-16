@@ -10,4 +10,10 @@
 **Publication Date:** 2024/07/05  
 **Published at:** https://kudos.dfo.no/
 
+**Title:**[Red Team Tools in the Hands of Cybercriminals and Nation States](https://documents.trendmicro.com/images/TEx/articles/Research_Paper-Red-Team-Tools.pdf)  
+**Author:** Stephen Hilt, Aliakbar Zahravi
+**Publisher:** Trend Research - Trend Micro  
+**Publication Date:** 2024/10  
+**Published at:** https://www.trendmicro.com
+
 
