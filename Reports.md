@@ -18,4 +18,10 @@
 **Publication Date:** 2024/10  
 **Published at:** https://www.trendmicro.com
 
+**Title:**[Bridging Divides, Transcending Borders - The Current State of the English Underground](https://documents.trendmicro.com/assets/white_papers/wp-bridging-divides-transcending-borders.pdf)  
+**Author:** Stephen Hilt, Mayra Rosario Fuentes
+**Publisher:** Trend Research - Trend Micro  
+**Publication Date:** 2025/01  
+**Published at:** https://www.trendmicro.com
+
 
